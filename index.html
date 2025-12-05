@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VELOPEX — Tecnologia que impulsiona você</title>
+  <meta name="description" content="VELOPEX — Soluções e suporte em tecnologia. Suporte técnico, desenvolvimento e consultoria.">
+  <link rel="icon" href="favicon.png" />
+  <style>
+    :root{
+      --bg:#0f1724; /* dark navy */
+      --accent:#0ea5e9; /* sky-ish */
+      --muted:#94a3b8;
+      --card:#0b1220;
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#071024);color:#e6eef6;line-height:1.5}
+    .container{max-width:1100px;margin:36px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:62px;height:62px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#075985);
+      display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:20px;color:#021027;box-shadow:0 6px 18px rgba(3,7,18,0.6)
+    }
+    nav a{color:var(--muted);margin-left:18px;text-decoration:none;font-size:15px}
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px}
+    .hero-card{background:linear-gradient(180deg,var(--card),var(--glass));padding:28px;border-radius:var(--radius);box-shadow:0 8px 30px rgba(2,6,15,0.6)}
+    h1{font-size:28px;margin:0 0 8px 0}
+    p.lead{color:var(--muted);margin:0 0 18px 0}
+    .cta{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--accent);color:#021027;font-weight:600;text-decoration:none}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+    .card{background:rgba(255,255,255,0.02);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .card h3{margin:0 0 8px 0}
+    footer{margin-top:28px;padding:18px;border-top:1px solid rgba(255,255,255,0.03);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--muted)}
+    .contact-list{display:flex;flex-direction:column;gap:6px}
+    .small{font-size:13px;color:var(--muted)}
+    @media(min-width:840px){
+      .hero{grid-template-columns:1fr 380px}
+      h1{font-size:34px}
+    }
+    /* simple form styles (non-functional placeholder) */
+    .contact-form input,.contact-form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;margin-top:8px}
+    .contact-form button{margin-top:10px;padding:10px 12px;border-radius:8px;border:0;background:var(--accent);color:#021027;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">V</div>
+        <div>
+          <div style="font-weight:700">VELOPEX</div>
+          <div class="small">Tecnologia que impulsiona você</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#servicos">Serviços</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <section class="hero-card">
+        <h1>Soluções em tecnologia para pequenas e médias empresas</h1>
+        <p class="lead">Suporte técnico, automação, planilhas inteligentes, criação de sites e consultoria para otimizar processos. Atendimento profissional em Maceió e região.</p>
+
+        <div class="services" id="servicos">
+          <div class="card">
+            <h3>Suporte Técnico</h3>
+            <p class="small">Atendimento remoto e presencial, manutenção, configuração de redes e estações.</p>
+          </div>
+          <div class="card">
+            <h3>Desenvolvimento Web</h3>
+            <p class="small">Sites institucionais, landing pages e integração com ferramentas de pagamento e contato.</p>
+          </div>
+          <div class="card">
+            <h3>Planilhas e Automação</h3>
+            <p class="small">Planilhas personalizadas, relatórios automatizados e gestão de medições para obras.</p>
+          </div>
+          <div class="card">
+            <h3>Consultoria</h3>
+            <p class="small">Avaliação de infraestrutura, recomendações e orçamento técnico para projetos.</p>
+          </div>
+        </div>
+
+        <div style="margin-top:16px">
+          <a class="cta" href="#contato">Solicitar Orçamento</a>
+        </div>
+      </section>
+
+      <aside class="hero-card">
+        <h2 id="sobre">Sobre</h2>
+        <p class="small">Olá — eu sou Handerson Santana, suporte técnico e fundador da VELOPEX. Atuo com suporte, desenvolvimento e serviços para empresas e profissionais autônomos. Atendimento em Maceió - AL.</p>
+
+        <div style="margin-top:14px">
+          <h3>Contato</h3>
+          <div class="contact-list">
+            <div><strong>Telefone:</strong> (82) 9 9673-0670</div>
+            <div><strong>E-mail:</strong> velopextecnologia@gmail.com</div>
+            <div><strong>Instagram:</strong> @velopex</div>
+          </div>
+
+          <div style="margin-top:12px">
+            <h3>Envie uma mensagem</h3>
+            <form class="contact-form" action="#" method="post" onsubmit="alert('Este é um formulário demonstrativo. Para ativar, conecte a um serviço de e-mail ou backend.'); return false;">
+              <input type="text" name="nome" placeholder="Seu nome" required />
+              <input type="email" name="email" placeholder="Seu e-mail" required />
+              <textarea name="mensagem" rows="4" placeholder="Descrição rápida do serviço" required></textarea>
+              <button type="submit">Enviar</button>
+            </form>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer id="contato">
+      <div class="small">© VELOPEX — Tecnologia que impulsiona você</div>
+      <div class="small">Desenvolvido por Handerson Santana — Maceió, AL</div>
+    </footer>
+  </div>
+</body>
+</html>
